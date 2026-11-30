@@ -1,0 +1,29 @@
+[plugin]
+config_version = "1.0.0"
+enabled = true
+groups = []
+
+[inference]
+adaptive_detection = true
+gray_enabled = true
+gray_threshold = 0.43
+gray_margin = 0.05
+model = "buffalo_l"
+provider = "auto"
+det_size = 416
+cpu_threads = 4
+threshold = 0.50
+margin = 0.075
+max_wait_ms = 170
+max_images = 3
+max_faces = 8
+max_image_mb = 8
+
+[fallback]
+enabled = false
+cooldown_seconds = 180
+
+[console]
+# 仅绑定 127.0.0.1；不支持外部网卡。
+enabled = true
+port = 18767

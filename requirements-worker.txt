@@ -1,0 +1,5 @@
+insightface==2.1
+numpy>=2,<3
+Pillow>=10,<13
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5

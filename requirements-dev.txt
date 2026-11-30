@@ -1,0 +1,7 @@
+maibot-plugin-sdk==2.23.0
+aiohttp>=3.9,<4
+numpy>=2,<3
+Pillow>=10,<13
+opencv-python-headless>=4.10,<5
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5

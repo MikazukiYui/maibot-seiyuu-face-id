@@ -1,0 +1,2861 @@
+[
+  {
+    "name_zh": "爱美",
+    "name_jp": "愛美",
+    "aliases": [
+      "AIMI",
+      "あいみん",
+      "寺川愛美",
+      "寺川爱美"
+    ],
+    "unit": [
+      "Poppin'Party"
+    ],
+    "x_handle": "aimi_sound",
+    "profile_url": "https://aimi.info/link",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "大冢纱英",
+    "name_jp": "大塚紗英",
+    "aliases": [
+      "大塚纱英",
+      "さえチ",
+      "Sae Otsuka"
+    ],
+    "unit": [
+      "Poppin'Party"
+    ],
+    "x_handle": "Sae_Otsuka",
+    "profile_url": "https://www.saeotsuka.jp/profile/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "西本里美",
+    "name_jp": "西本りみ",
+    "aliases": [
+      "りみりん",
+      "Rimi Nishimoto"
+    ],
+    "unit": [
+      "Poppin'Party"
+    ],
+    "x_handle": "rimi_nsmt",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/nishimoto_rimi/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "大桥彩香",
+    "name_jp": "大橋彩香",
+    "aliases": [
+      "へご",
+      "へごちん",
+      "はっしー",
+      "Ayaka Ohashi"
+    ],
+    "unit": [
+      "Poppin'Party"
+    ],
+    "x_handle": "AyakaOhashi",
+    "profile_url": "https://inspion-agc.co.jp/ja/talent/ohashi-ayaka/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "伊藤彩沙",
+    "name_jp": "伊藤彩沙",
+    "aliases": [
+      "あやさ",
+      "あやさちゃん",
+      "Ayasa Ito"
+    ],
+    "unit": [
+      "Poppin'Party",
+      "スタァライト九九組"
+    ],
+    "x_handle": "ayasa_ito",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/ito_ayasa/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "相羽爱奈",
+    "name_jp": "相羽あいな",
+    "aliases": [
+      "あいあい",
+      "相羽爱菜",
+      "Aina Aiba"
+    ],
+    "unit": [
+      "Roselia",
+      "スタァライト九九組"
+    ],
+    "x_handle": "aibaaiai",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/aiba_aina/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "工藤晴香",
+    "name_jp": "工藤晴香",
+    "aliases": [
+      "kdhr",
+      "くどはる",
+      "Haruka Kudo"
+    ],
+    "unit": [
+      "Roselia"
+    ],
+    "x_handle": "kudoharuka910",
+    "profile_url": "https://kdharoom.com/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "中岛由贵",
+    "name_jp": "中島由貴",
+    "aliases": [
+      "ゆっきー",
+      "Yuki Nakashima"
+    ],
+    "unit": [
+      "Roselia"
+    ],
+    "x_handle": "Yuki_Nakashim",
+    "profile_url": "https://www.beffect.co.jp/talent/yuki/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "樱川惠",
+    "name_jp": "櫻川めぐ",
+    "aliases": [
+      "桜川めぐ",
+      "めぐちぃ",
+      "Megu Sakuragawa"
+    ],
+    "unit": [
+      "Roselia"
+    ],
+    "x_handle": "sakuragawa_megu",
+    "profile_url": "https://sakuragawa-megu.com/profiles",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "志崎桦音",
+    "name_jp": "志崎樺音",
+    "aliases": [
+      "のんちゃん",
+      "Kanon Shizaki"
+    ],
+    "unit": [
+      "Roselia"
+    ],
+    "x_handle": "Kanon_Shizaki",
+    "profile_url": "https://kanonshizaki.com/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "Raychell",
+    "name_jp": "Raychell",
+    "aliases": [
+      "Lay",
+      "レイチェル"
+    ],
+    "unit": [
+      "RAISE A SUILEN"
+    ],
+    "x_handle": "Lay0113",
+    "profile_url": "https://avex.jp/raychell/profile/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "小原莉子",
+    "name_jp": "小原莉子",
+    "aliases": [
+      "こはらり",
+      "りこぴん",
+      "Riko Kohara"
+    ],
+    "unit": [
+      "RAISE A SUILEN"
+    ],
+    "x_handle": "Riko_kohara",
+    "profile_url": "https://ja.wikipedia.org/wiki/小原莉子",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "夏芽",
+    "name_jp": "夏芽",
+    "aliases": [
+      "Natsume",
+      "なちゅめ"
+    ],
+    "unit": [
+      "RAISE A SUILEN"
+    ],
+    "x_handle": "nananananachume",
+    "profile_url": "https://www.hubsun-entertainment.com/talent/natsume/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "仓知玲凤",
+    "name_jp": "倉知玲鳳",
+    "aliases": [
+      "Reo Kurachi"
+    ],
+    "unit": [
+      "RAISE A SUILEN"
+    ],
+    "x_handle": "kurachireo",
+    "profile_url": "https://zh.wikipedia.org/wiki/倉知玲鳳",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "纺木吏佐",
+    "name_jp": "紡木吏佐",
+    "aliases": [
+      "つむつむ",
+      "Risa Tsumugi"
+    ],
+    "unit": [
+      "RAISE A SUILEN"
+    ],
+    "x_handle": "risa_tsumugi",
+    "profile_url": "https://mittma.com/profile/risa_tsumugi/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "进藤天音",
+    "name_jp": "進藤あまね",
+    "aliases": [
+      "あまねす",
+      "Amane Shindo"
+    ],
+    "unit": [
+      "Morfonica",
+      "蓮ノ空（105期）"
+    ],
+    "x_handle": "amane_bushi",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/shindou_amane/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "直田姬奈",
+    "name_jp": "直田姫奈",
+    "aliases": [
+      "すぐひな",
+      "Hina Suguta"
+    ],
+    "unit": [
+      "Morfonica"
+    ],
+    "x_handle": "hina_suguta",
+    "profile_url": "https://columbia.jp/sugutahina/prof.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "西尾夕香",
+    "name_jp": "西尾夕香",
+    "aliases": [
+      "おゆちゃん",
+      "おゆ",
+      "Yuka Nishio"
+    ],
+    "unit": [
+      "Morfonica"
+    ],
+    "x_handle": "240y_k",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/nishio_yuka/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "mika",
+    "name_jp": "mika",
+    "aliases": [
+      "みか",
+      "mika先生"
+    ],
+    "unit": [
+      "Morfonica"
+    ],
+    "x_handle": "mika_d_dr",
+    "profile_url": "https://thetv.jp/person/2000055300/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "Ayasa",
+    "name_jp": "Ayasa",
+    "aliases": [
+      "あやさ",
+      "Ayasa violin"
+    ],
+    "unit": [
+      "Morfonica"
+    ],
+    "x_handle": "AyAsA_violin",
+    "profile_url": "https://ayasa-violin.com/profiles/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "羊宫妃那",
+    "name_jp": "羊宮妃那",
+    "aliases": [
+      "ようみや",
+      "Hina Yomiya"
+    ],
+    "unit": [
+      "MyGO!!!!!"
+    ],
+    "x_handle": "Hina_Youmiya",
+    "profile_url": "https://www.aoni.co.jp/search/yomiya-hina.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "立石凛",
+    "name_jp": "立石凛",
+    "aliases": [
+      "りんちゃん",
+      "Rin Tateishi"
+    ],
+    "unit": [
+      "MyGO!!!!!"
+    ],
+    "x_handle": "ttisrn_0710",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/tateishi_rin/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "青木阳菜",
+    "name_jp": "青木陽菜",
+    "aliases": [
+      "ひなぴよ",
+      "Hina Aoki"
+    ],
+    "unit": [
+      "MyGO!!!!!",
+      "シークフェルト音楽学院中等部"
+    ],
+    "x_handle": "aoki__hina",
+    "profile_url": "https://bm-echoes.com/creators/aoki-hina/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "小日向美香",
+    "name_jp": "小日向美香",
+    "aliases": [
+      "みかん",
+      "Mika Kohinata"
+    ],
+    "unit": [
+      "MyGO!!!!!"
+    ],
+    "x_handle": "kohinatamika",
+    "profile_url": "https://www.s-inc.jp/mika-kohinata",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "林鼓子",
+    "name_jp": "林鼓子",
+    "aliases": [
+      "ココちゃん",
+      "Coco Hayashi"
+    ],
+    "unit": [
+      "MyGO!!!!!",
+      "虹ヶ咲"
+    ],
+    "x_handle": "cocohayashi515",
+    "profile_url": "https://www.ll-fans.jp/data/cast/68",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "佐佐木李子",
+    "name_jp": "佐々木李子",
+    "aliases": [
+      "Rico Sasaki"
+    ],
+    "unit": [
+      "Ave Mujica"
+    ],
+    "x_handle": "sasakirico",
+    "profile_url": "https://sasakirico.com/profile.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "渡濑结月",
+    "name_jp": "渡瀬結月",
+    "aliases": [
+      "ゆづむん",
+      "Yuzuki Watase"
+    ],
+    "unit": [
+      "Ave Mujica"
+    ],
+    "x_handle": "Watase_Yuzuki",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/watase_yuzuki/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "冈田梦以",
+    "name_jp": "岡田夢以",
+    "aliases": [
+      "めいしゃん",
+      "Mei Okada"
+    ],
+    "unit": [
+      "Ave Mujica"
+    ],
+    "x_handle": "okada_mei0519",
+    "profile_url": "https://maysland.jp/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "米泽茜",
+    "name_jp": "米澤茜",
+    "aliases": [
+      "あかね",
+      "Akane Yonezawa"
+    ],
+    "unit": [
+      "Ave Mujica"
+    ],
+    "x_handle": "AkaneY_banu",
+    "profile_url": "https://akaneyonezawa.com/profile",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "高尾奏音",
+    "name_jp": "高尾奏音",
+    "aliases": [
+      "のんのん",
+      "かのん",
+      "Kanon Takao"
+    ],
+    "unit": [
+      "Ave Mujica"
+    ],
+    "x_handle": "Kanon_Takao",
+    "profile_url": "https://ancheri.co.jp/talent/kanon_takao.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "榆井希实",
+    "name_jp": "楡井希実",
+    "aliases": [
+      "のんすけ",
+      "Nozomi Nirei"
+    ],
+    "unit": [
+      "蓮ノ空（103期）"
+    ],
+    "x_handle": "NozomiNirei",
+    "profile_url": "https://holypeak.com/talent/voice-actor-women/楡井-希実/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "野中心菜",
+    "name_jp": "野中ここな",
+    "aliases": [
+      "なっす",
+      "Cocona Nonaka",
+      "Kokona Nonaka"
+    ],
+    "unit": [
+      "蓮ノ空（103期）"
+    ],
+    "x_handle": "cocona_nonaka",
+    "profile_url": "https://www.amuse.co.jp/artist/A8878/index.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "花宫初奈",
+    "name_jp": "花宮初奈",
+    "aliases": [
+      "ういさま",
+      "Niina Hanamiya"
+    ],
+    "unit": [
+      "蓮ノ空（102期）"
+    ],
+    "x_handle": "hanamiya_nina",
+    "profile_url": "https://www.aoni.co.jp/search/hanamiya-niina.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "佐佐木琴子",
+    "name_jp": "佐々木琴子",
+    "aliases": [
+      "こっちゃん",
+      "Kotoko Sasaki"
+    ],
+    "unit": [
+      "蓮ノ空（102期）"
+    ],
+    "x_handle": "ssk_ktk828",
+    "profile_url": "https://www.ll-fans.jp/data/cast/65",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "菅叶和",
+    "name_jp": "菅叶和",
+    "aliases": [
+      "菅 叶和",
+      "かんかん",
+      "Kanna Kan"
+    ],
+    "unit": [
+      "蓮ノ空（103期）"
+    ],
+    "x_handle": "kannkannna",
+    "profile_url": "https://haikyo.co.jp/profile/profile.php?ActorID=13093",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "月音瑚奈",
+    "name_jp": "月音こな",
+    "aliases": [
+      "こなち",
+      "Kona Tsukine"
+    ],
+    "unit": [
+      "蓮ノ空（102期）"
+    ],
+    "x_handle": "KonaTsukine",
+    "profile_url": "https://apollobay.jp/talent/月音こな/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "樱井阳菜",
+    "name_jp": "櫻井陽菜",
+    "aliases": [
+      "鲶鱼",
+      "ひーちゃん",
+      "Hina Sakurai"
+    ],
+    "unit": [
+      "蓮ノ空（104期）"
+    ],
+    "x_handle": "sakuraihi_na",
+    "profile_url": "https://www.ll-fans.jp/data/cast/121",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "叶山风花",
+    "name_jp": "葉山風花",
+    "aliases": [
+      "ふーちゃん",
+      "Fuka Hayama"
+    ],
+    "unit": [
+      "蓮ノ空（104期）"
+    ],
+    "x_handle": "Hayama_Fuka",
+    "profile_url": "https://holypeak.com/talent/voice-actor-women/葉山-風花/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "来栖凛",
+    "name_jp": "来栖りん",
+    "aliases": [
+      "りんちゃん",
+      "Rin Kurusu"
+    ],
+    "unit": [
+      "蓮ノ空（104期）"
+    ],
+    "x_handle": "kurusurindesu",
+    "profile_url": "https://www.ll-fans.jp/data/cast/122",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "三宅美羽",
+    "name_jp": "三宅美羽",
+    "aliases": [
+      "Miu Miyake"
+    ],
+    "unit": [
+      "蓮ノ空（105期）",
+      "AiScReam"
+    ],
+    "x_handle": "_mmiya_mm",
+    "profile_url": "https://www.ll-fans.jp/data/cast/135",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "星宫じゅりあ",
+    "name_jp": "星宮じゅりあ",
+    "aliases": [
+      "じゅりちゃん",
+      "Julia Hoshimiya"
+    ],
+    "unit": [
+      "蓮ノ空（106期）"
+    ],
+    "x_handle": null,
+    "profile_url": "https://www.ll-fans.jp/data/cast/152",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "朝阳花菜",
+    "name_jp": "朝陽花菜",
+    "aliases": [
+      "Kana Asahi"
+    ],
+    "unit": [
+      "蓮ノ空（106期）"
+    ],
+    "x_handle": "asahi_kana18",
+    "profile_url": "https://innocent-voice.jp/artists/kana-asahi.php",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "汤浅かなえ",
+    "name_jp": "湯浅かなえ",
+    "aliases": [
+      "Kanae Yuasa"
+    ],
+    "unit": [
+      "蓮ノ空（106期）"
+    ],
+    "x_handle": "yuasakanae805",
+    "profile_url": "https://amuse-creative-studio.jp/artist/15082/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "小山百代",
+    "name_jp": "小山百代",
+    "aliases": [
+      "もよちゃん",
+      "Momoyo Koyama"
+    ],
+    "unit": [
+      "スタァライト九九組"
+    ],
+    "x_handle": "koyamamomoyo",
+    "profile_url": "https://ja.wikipedia.org/wiki/小山百代",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "三森铃子",
+    "name_jp": "三森すずこ",
+    "aliases": [
+      "みもりん",
+      "mimorin",
+      "Suzuko Mimori"
+    ],
+    "unit": [
+      "スタァライト九九組",
+      "μ's"
+    ],
+    "x_handle": "mimori_suzuko",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/mimori_suzuko/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "富田麻帆",
+    "name_jp": "富田麻帆",
+    "aliases": [
+      "まほ姉",
+      "Maho Tomita"
+    ],
+    "unit": [
+      "スタァライト九九組"
+    ],
+    "x_handle": "maho_tomita6261",
+    "profile_url": "https://zh.wikipedia.org/wiki/富田麻帆",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "佐藤日向",
+    "name_jp": "佐藤日向",
+    "aliases": [
+      "ひーちゃん",
+      "Hinata Sato"
+    ],
+    "unit": [
+      "スタァライト九九組",
+      "Saint Snow"
+    ],
+    "x_handle": "satohina1223",
+    "profile_url": "https://www.amuse.co.jp/artist/A8258/index.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "岩田阳葵",
+    "name_jp": "岩田陽葵",
+    "aliases": [
+      "はるちゃん",
+      "Haruki Iwata"
+    ],
+    "unit": [
+      "スタァライト九九組",
+      "harmoe"
+    ],
+    "x_handle": "haruki_iwata",
+    "profile_url": "https://ja.wikipedia.org/wiki/岩田陽葵",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "小泉萌香",
+    "name_jp": "小泉萌香",
+    "aliases": [
+      "もえぴ",
+      "Moeka Koizumi"
+    ],
+    "unit": [
+      "スタァライト九九組",
+      "虹ヶ咲",
+      "harmoe"
+    ],
+    "x_handle": "k_moeka_",
+    "profile_url": "https://www.amuse.co.jp/artist/A8700/index.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "生田辉",
+    "name_jp": "生田輝",
+    "aliases": [
+      "てるりん",
+      "Teru Ikuta"
+    ],
+    "unit": [
+      "スタァライト九九組"
+    ],
+    "x_handle": "Teru_Ikuta",
+    "profile_url": "https://www.queens-ave.com/talent/teru-ikuta/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "伊达小百合",
+    "name_jp": "伊達さゆり",
+    "aliases": [
+      "さゆりん",
+      "Sayuri Date"
+    ],
+    "unit": [
+      "Liella!"
+    ],
+    "x_handle": "SayuriDate",
+    "profile_url": "https://www.ll-fans.jp/data/cast/35",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "黎狱",
+    "name_jp": "Liyuu",
+    "aliases": [
+      "Liyuu",
+      "リーユウ",
+      "鲤鱼",
+      "鯉魚"
+    ],
+    "unit": [
+      "Liella!"
+    ],
+    "x_handle": "Liyu0109",
+    "profile_url": "https://liyuu0109.com/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "岬奈子",
+    "name_jp": "岬なこ",
+    "aliases": [
+      "なこ",
+      "Nako Misaki"
+    ],
+    "unit": [
+      "Liella!"
+    ],
+    "x_handle": "MisakiNako_",
+    "profile_url": "https://misakinako.lantis.jp/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "佩顿尚未",
+    "name_jp": "ペイトン尚未",
+    "aliases": [
+      "ペイちゃん",
+      "ペイトン",
+      "Naomi Payton"
+    ],
+    "unit": [
+      "Liella!"
+    ],
+    "x_handle": "_Naomi_Payton_",
+    "profile_url": "https://www.ll-fans.jp/data/cast/38",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "青山渚",
+    "name_jp": "青山なぎさ",
+    "aliases": [
+      "なぎちゃん",
+      "Nagisa Aoyama"
+    ],
+    "unit": [
+      "Liella!"
+    ],
+    "x_handle": "AoyamaNagisa",
+    "profile_url": "https://www.crocodile-ltd.com/talent/aoyama-nagisa",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "铃原希实",
+    "name_jp": "鈴原希実",
+    "aliases": [
+      "のんちゃん",
+      "Nozomi Suzuhara"
+    ],
+    "unit": [
+      "Liella!"
+    ],
+    "x_handle": "NozomiSuzuhara",
+    "profile_url": "https://www.ll-fans.jp/data/cast/44",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "薮岛朱音",
+    "name_jp": "薮島朱音",
+    "aliases": [
+      "藪島朱音",
+      "やぶちゃん",
+      "Akane Yabushima"
+    ],
+    "unit": [
+      "Liella!"
+    ],
+    "x_handle": "a_yabushima",
+    "profile_url": "https://www.ll-fans.jp/data/cast/45",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "大熊和奏",
+    "name_jp": "大熊和奏",
+    "aliases": [
+      "くまちゃん",
+      "Wakana Okuma"
+    ],
+    "unit": [
+      "Liella!",
+      "AiScReam"
+    ],
+    "x_handle": "spileben",
+    "profile_url": "https://spileben.com/profile",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "绘森彩",
+    "name_jp": "絵森彩",
+    "aliases": [
+      "えもりん",
+      "えも",
+      "Aya Emori"
+    ],
+    "unit": [
+      "Liella!"
+    ],
+    "x_handle": "AyaEmori_BOX",
+    "profile_url": "https://www.ll-fans.jp/data/cast/47",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "结那",
+    "name_jp": "結那",
+    "aliases": [
+      "ゆいな",
+      "Yuina"
+    ],
+    "unit": [
+      "Liella!"
+    ],
+    "x_handle": "0927_yuina",
+    "profile_url": "https://lustqueen.info/news/2/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "坂仓花",
+    "name_jp": "坂倉花",
+    "aliases": [
+      "さくちゃん",
+      "Sakura Sakakura"
+    ],
+    "unit": [
+      "Liella!"
+    ],
+    "x_handle": "Sakakura_Sakura",
+    "profile_url": "https://ja.wikipedia.org/wiki/坂倉花",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "矢野妃菜喜",
+    "name_jp": "矢野妃菜喜",
+    "aliases": [
+      "ひなきちゃん",
+      "Hinaki Yano"
+    ],
+    "unit": [
+      "虹ヶ咲"
+    ],
+    "x_handle": "yano_hinaki35",
+    "profile_url": "https://www.ll-fans.jp/data/cast/49",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "大西亚玖璃",
+    "name_jp": "大西亜玖璃",
+    "aliases": [
+      "あぐぽん",
+      "Aguri Onishi"
+    ],
+    "unit": [
+      "虹ヶ咲",
+      "AiScReam"
+    ],
+    "x_handle": "aguri_onishi",
+    "profile_url": "https://www.ll-fans.jp/data/cast/25",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "相良茉优",
+    "name_jp": "相良茉優",
+    "aliases": [
+      "まゆち",
+      "Mayu Sagara"
+    ],
+    "unit": [
+      "虹ヶ咲"
+    ],
+    "x_handle": "MayuSgr",
+    "profile_url": "https://www.universal-music.co.jp/sagara-mayu/biography/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "前田佳织里",
+    "name_jp": "前田佳織里",
+    "aliases": [
+      "かおりん",
+      "Kaori Maeda"
+    ],
+    "unit": [
+      "虹ヶ咲"
+    ],
+    "x_handle": "kaor1n_n",
+    "profile_url": "https://www.ll-fans.jp/data/cast/27",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "久保田未梦",
+    "name_jp": "久保田未夢",
+    "aliases": [
+      "みゆたん",
+      "Miyu Kubota"
+    ],
+    "unit": [
+      "虹ヶ咲"
+    ],
+    "x_handle": "iRis_k_miyu",
+    "profile_url": "https://www.ll-fans.jp/data/cast/28",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "村上奈津实",
+    "name_jp": "村上奈津実",
+    "aliases": [
+      "なっちゃん",
+      "Natsumi Murakami"
+    ],
+    "unit": [
+      "虹ヶ咲"
+    ],
+    "x_handle": "natyaaaaaaan07",
+    "profile_url": "https://www.ll-fans.jp/data/cast/29",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "鬼头明里",
+    "name_jp": "鬼頭明里",
+    "aliases": [
+      "あかりん",
+      "Akari Kito"
+    ],
+    "unit": [
+      "虹ヶ咲"
+    ],
+    "x_handle": "kitoakari_1016",
+    "profile_url": "https://www.ll-fans.jp/data/cast/30",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "指出毬亚",
+    "name_jp": "指出毬亜",
+    "aliases": [
+      "ちゅんるん",
+      "Maria Sashide"
+    ],
+    "unit": [
+      "虹ヶ咲"
+    ],
+    "x_handle": "sashide_m",
+    "profile_url": "https://withline.jp/talent/maria_sashide",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "田中千惠美",
+    "name_jp": "田中ちえ美",
+    "aliases": [
+      "ちぇみー",
+      "Chiemi Tanaka"
+    ],
+    "unit": [
+      "虹ヶ咲"
+    ],
+    "x_handle": "t_chiemi1006",
+    "profile_url": "https://www.ll-fans.jp/data/cast/33",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "内田秀",
+    "name_jp": "内田秀",
+    "aliases": [
+      "秀ちゃん",
+      "Shu Uchida"
+    ],
+    "unit": [
+      "虹ヶ咲"
+    ],
+    "x_handle": "uchida_shu0524",
+    "profile_url": "https://www.just-pro.jp/talent/justpro_voice/uchida_shu/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "法元明菜",
+    "name_jp": "法元明菜",
+    "aliases": [
+      "ほーみん",
+      "Akina Homoto"
+    ],
+    "unit": [
+      "虹ヶ咲"
+    ],
+    "x_handle": "homoto_akina",
+    "profile_url": "https://homoto-akina.com/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "远藤璃菜",
+    "name_jp": "遠藤璃菜",
+    "aliases": [
+      "りなちゃん",
+      "Rina Endo"
+    ],
+    "unit": [
+      "いきづらい部！",
+      "AiScReam"
+    ],
+    "x_handle": "e_rina_ta",
+    "profile_url": "https://www.at-production.jp/talent/endo-rina/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "绫咲穗音",
+    "name_jp": "綾咲穂音",
+    "aliases": [
+      "Honon Ayasaki"
+    ],
+    "unit": [
+      "いきづらい部！"
+    ],
+    "x_handle": "Ayasaki_Honon",
+    "profile_url": "https://holypeak.com/talent/voice-actor-women/綾咲-穂音/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "宫野芹",
+    "name_jp": "宮野芹",
+    "aliases": [
+      "せりちゃん",
+      "Seri Miyano"
+    ],
+    "unit": [
+      "いきづらい部！"
+    ],
+    "x_handle": "srchan07",
+    "profile_url": "https://www.ll-fans.jp/data/cast/138",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "奥村优季",
+    "name_jp": "奥村優季",
+    "aliases": [
+      "Yuki Okumura"
+    ],
+    "unit": [
+      "いきづらい部！"
+    ],
+    "x_handle": "okmr_yu",
+    "profile_url": "https://www.ll-fans.jp/data/cast/142",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "逢田梨香子",
+    "name_jp": "逢田梨香子",
+    "aliases": [
+      "りきゃこ",
+      "Rikako Aida"
+    ],
+    "unit": [
+      "Aqours"
+    ],
+    "x_handle": "Rikako_Aida",
+    "profile_url": "https://ja.wikipedia.org/wiki/逢田梨香子",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "降幡爱",
+    "name_jp": "降幡愛",
+    "aliases": [
+      "ふりりん",
+      "Ai Furihata"
+    ],
+    "unit": [
+      "Aqours"
+    ],
+    "x_handle": "furihata_ai",
+    "profile_url": "https://www.ll-fans.jp/data/cast/22",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "仲町阿拉蕾",
+    "name_jp": "仲町あられ",
+    "aliases": [
+      "あられ",
+      "Arale Nakamachi"
+    ],
+    "unit": [
+      "夢限大みゅーたいぷ"
+    ],
+    "x_handle": "arale_yumemita",
+    "profile_url": "https://bm-echoes.com/creators/arale-yumemita/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "宫永野乃花",
+    "name_jp": "宮永ののか",
+    "aliases": [
+      "ののか",
+      "Nonoka Miyanaga"
+    ],
+    "unit": [
+      "夢限大みゅーたいぷ"
+    ],
+    "x_handle": "nonoka_yumemita",
+    "profile_url": "https://bm-echoes.com/creators/nonoka-yumemita/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "峰月律",
+    "name_jp": "峰月律",
+    "aliases": [
+      "律",
+      "Ritsu Minetsuki"
+    ],
+    "unit": [
+      "夢限大みゅーたいぷ"
+    ],
+    "x_handle": "ritsu_yumemita",
+    "profile_url": "https://bm-echoes.com/creators/ritsu-yumemita/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "藤都子",
+    "name_jp": "藤都子",
+    "aliases": [
+      "みやこ",
+      "Miyako Fuji"
+    ],
+    "unit": [
+      "夢限大みゅーたいぷ"
+    ],
+    "x_handle": "miyako_yumemita",
+    "profile_url": "https://bm-echoes.com/creators/miyako-yumemita/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "千石由乃",
+    "name_jp": "千石ユノ",
+    "aliases": [
+      "千石优诺",
+      "ユノ",
+      "Yuno Sengoku"
+    ],
+    "unit": [
+      "夢限大みゅーたいぷ"
+    ],
+    "x_handle": "yuno_yumemita",
+    "profile_url": "https://bm-echoes.com/creators/yuno-yumemita/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "结川麻希",
+    "name_jp": "結川あさき",
+    "aliases": [
+      "結川麻希",
+      "Asaki Yuikawa"
+    ],
+    "unit": [
+      "millsage"
+    ],
+    "x_handle": "asakitime",
+    "profile_url": "https://www.onsen.ag/program/asaki",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "伊驹百合绘",
+    "name_jp": "伊駒ゆりえ",
+    "aliases": [
+      "Yurie Igoma",
+      "ごまちゃん"
+    ],
+    "unit": [
+      "millsage"
+    ],
+    "x_handle": "igoma_y",
+    "profile_url": "https://bang-dream.com/artist/millsage/hamasaki-mahoro/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "药师寺李有",
+    "name_jp": "薬師寺李有",
+    "aliases": [
+      "Ria Yakushiji"
+    ],
+    "unit": [
+      "millsage"
+    ],
+    "x_handle": "Ria_Yakushiji",
+    "profile_url": "https://bang-dream.com/artist/millsage/shiomi-hotaru/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "咲川雏乃",
+    "name_jp": "咲川ひなの",
+    "aliases": [
+      "Hinano Sakikawa"
+    ],
+    "unit": [
+      "millsage"
+    ],
+    "x_handle": "hinano_sak122",
+    "profile_url": "https://stay-luck.com/talent/sakikawa-hinano/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "千春",
+    "name_jp": "千春",
+    "aliases": [
+      "Chiharu",
+      "ちはる"
+    ],
+    "unit": [
+      "millsage"
+    ],
+    "x_handle": "chiharu_okr",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/chiharu/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "菱川花菜",
+    "name_jp": "菱川花菜",
+    "aliases": [
+      "Hana Hishikawa"
+    ],
+    "unit": [
+      "一家Dumb Rock!"
+    ],
+    "x_handle": null,
+    "profile_url": "https://bang-dream.com/artist/ikka-dumb-rock/umezato-chieri/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "橘芽衣",
+    "name_jp": "橘めい",
+    "aliases": [
+      "May Tachibana",
+      "Mei Tachibana"
+    ],
+    "unit": [
+      "一家Dumb Rock!"
+    ],
+    "x_handle": "May_o_o_T",
+    "profile_url": "https://www.amuse.co.jp/artist/A9019/index.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "远野光",
+    "name_jp": "遠野ひかる",
+    "aliases": [
+      "とのぴー",
+      "Hikaru Tono"
+    ],
+    "unit": [
+      "一家Dumb Rock!",
+      "シークフェルト音楽学院高等部",
+      "Assault Lily 一柳隊"
+    ],
+    "x_handle": "hikaru_tono",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/tono_hikaru/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "凉泉樱花",
+    "name_jp": "涼泉桜花",
+    "aliases": [
+      "Sakura Suzumi",
+      "涼泉櫻花"
+    ],
+    "unit": [
+      "一家Dumb Rock!"
+    ],
+    "x_handle": "SuzumiSakura305",
+    "profile_url": "https://www.sma.co.jp/s/sma/artist/657?ima=0000&link=ROBO004",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "佐仓绫音",
+    "name_jp": "佐倉綾音",
+    "aliases": [
+      "あやねる",
+      "Ayane Sakura"
+    ],
+    "unit": [
+      "Afterglow"
+    ],
+    "x_handle": null,
+    "profile_url": "https://www.aoni.co.jp/search/sakura-ayane.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "日笠阳子",
+    "name_jp": "日笠陽子",
+    "aliases": [
+      "ひよっち",
+      "Yoko Hikasa"
+    ],
+    "unit": [
+      "Afterglow",
+      "けいおん！"
+    ],
+    "x_handle": null,
+    "profile_url": "https://inari-inc.com/talent/yoko-hikasa/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "前岛亚美",
+    "name_jp": "前島亜美",
+    "aliases": [
+      "あみた",
+      "Ami Maeshima"
+    ],
+    "unit": [
+      "Pastel＊Palettes",
+      "Photon Maiden（初代・新島衣舞紀）"
+    ],
+    "x_handle": "_maeshima_ami",
+    "profile_url": "https://www.kingrecords.co.jp/cs/artist/artist.aspx?artist=46738",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "上坂堇",
+    "name_jp": "上坂すみれ",
+    "aliases": [
+      "すみぺ",
+      "Sumire Uesaka"
+    ],
+    "unit": [
+      "Pastel＊Palettes",
+      "夜のクラゲは泳げない"
+    ],
+    "x_handle": "uesaka_official",
+    "profile_url": "https://king-cr.jp/artist/uesakasumire/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "伊藤美来",
+    "name_jp": "伊藤美来",
+    "aliases": [
+      "みっく",
+      "Miku Ito"
+    ],
+    "unit": [
+      "Hello, Happy World!",
+      "Assault Lily 一柳隊 with 一柳結梨",
+      "夜のクラゲは泳げない"
+    ],
+    "x_handle": "InfoItomiku",
+    "profile_url": "https://columbia.jp/artist-info/itomiku/link.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "丰田萌绘",
+    "name_jp": "豊田萌絵",
+    "aliases": [
+      "もえし",
+      "Moe Toyota"
+    ],
+    "unit": [
+      "Hello, Happy World!",
+      "響け！ユーフォニアム"
+    ],
+    "x_handle": "toyotamoe",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/toyota_moe/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "黑泽朋世",
+    "name_jp": "黒沢ともよ",
+    "aliases": [
+      "ともよ様",
+      "Tomoyo Kurosawa"
+    ],
+    "unit": [
+      "Hello, Happy World!",
+      "響け！ユーフォニアム"
+    ],
+    "x_handle": "TomoyoKurosawa",
+    "profile_url": "https://www.toho-ent.co.jp/actor/42200",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "各务华梨",
+    "name_jp": "各務華梨",
+    "aliases": [
+      "Karin Kagami"
+    ],
+    "unit": [
+      "Happy Around!"
+    ],
+    "x_handle": "kagami_karin",
+    "profile_url": "https://www.s-inc.jp/karin-kagami",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "三村遥佳",
+    "name_jp": "三村遙佳",
+    "aliases": [
+      "ちんはる",
+      "Haruka Mimura"
+    ],
+    "unit": [
+      "Happy Around!",
+      "Assault Lily ヘルヴォル"
+    ],
+    "x_handle": "mimura_haruka",
+    "profile_url": "https://with-haruka.bitfan.id/updates",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "入江麻衣子",
+    "name_jp": "入江麻衣子",
+    "aliases": [
+      "Maiko Irie"
+    ],
+    "unit": [
+      "Happy Around!"
+    ],
+    "x_handle": "iriemaiko",
+    "profile_url": "https://withline.jp/talent/maiko_irie",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "高木美佑",
+    "name_jp": "高木美佑",
+    "aliases": [
+      "みゅー",
+      "Miyu Takagi"
+    ],
+    "unit": [
+      "Peaky P-key"
+    ],
+    "x_handle": "Yukgaejang98",
+    "profile_url": "https://ja.wikipedia.org/wiki/高木美佑",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "七木奏音",
+    "name_jp": "七木奏音",
+    "aliases": [
+      "Kanon Nanaki"
+    ],
+    "unit": [
+      "Photon Maiden",
+      "青嵐総合芸術院"
+    ],
+    "x_handle": "nanakikanon",
+    "profile_url": "https://fennec-fox.com/talent-list/七木-奏音/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "平岛夏海",
+    "name_jp": "平嶋夏海",
+    "aliases": [
+      "なっちゃん",
+      "Natsumi Hirajima"
+    ],
+    "unit": [
+      "Merm4id"
+    ],
+    "x_handle": "nacchan_h0528",
+    "profile_url": "https://723-x.net/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "樱田彩羽",
+    "name_jp": "桜田彩羽",
+    "aliases": [
+      "Iroha Sakurada"
+    ],
+    "unit": [
+      "Merm4id"
+    ],
+    "x_handle": "iroha_sakurada",
+    "profile_url": "https://d4dj-pj.com/cast-staff/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "根岸爱",
+    "name_jp": "根岸愛",
+    "aliases": [
+      "あいぽん",
+      "Ai Negishi"
+    ],
+    "unit": [
+      "Merm4id"
+    ],
+    "x_handle": "negishiai",
+    "profile_url": "https://platinumproduction.jp/talent/negishiai/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "加藤里保菜",
+    "name_jp": "加藤里保菜",
+    "aliases": [
+      "りほにゃん",
+      "Rihona Kato"
+    ],
+    "unit": [
+      "燐舞曲"
+    ],
+    "x_handle": "rihonyan103",
+    "profile_url": "https://katorihona.com/profiles",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "海弓首里",
+    "name_jp": "海弓シュリ",
+    "aliases": [
+      "海弓修莉",
+      "Shuri Miyumi"
+    ],
+    "unit": [
+      "燐舞曲"
+    ],
+    "x_handle": "miyumi_shuri",
+    "profile_url": "https://zh.wikipedia.org/wiki/海弓首里",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "桃野春奈",
+    "name_jp": "もものはるな",
+    "aliases": [
+      "Haruna Momono"
+    ],
+    "unit": [
+      "燐舞曲"
+    ],
+    "x_handle": "mom0no",
+    "profile_url": "https://thetv.jp/person/1000088222/sns/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "つんこ",
+    "name_jp": "つんこ",
+    "aliases": [
+      "Tsunko"
+    ],
+    "unit": [
+      "燐舞曲"
+    ],
+    "x_handle": "tsunko_p",
+    "profile_url": "https://omotenashibeats.jp/profile/member.php?id=1002389",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "反田叶月",
+    "name_jp": "反田葉月",
+    "aliases": [
+      "はーちゃん",
+      "Hazuki Tanda"
+    ],
+    "unit": [
+      "Lyrical Lily"
+    ],
+    "x_handle": "tanda_hazuki",
+    "profile_url": "https://platinumpixel.co.jp/talent/tandahaduki",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "深川瑠华",
+    "name_jp": "深川瑠華",
+    "aliases": [
+      "るかるん",
+      "Ruka Fukagawa"
+    ],
+    "unit": [
+      "Lyrical Lily",
+      "シークフェルト音楽学院中等部"
+    ],
+    "x_handle": "Ruka_Fukagawa96",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/fukagawa_ruka/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "小岩井小鸟",
+    "name_jp": "小岩井ことり",
+    "aliases": [
+      "こっこちゃん",
+      "Kotori Koiwai"
+    ],
+    "unit": [
+      "UniChØrd"
+    ],
+    "x_handle": "koiwai_kotori",
+    "profile_url": "https://ja.wikipedia.org/wiki/小岩井ことり",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "高桥花林",
+    "name_jp": "高橋花林",
+    "aliases": [
+      "かりりん",
+      "Karin Takahashi"
+    ],
+    "unit": [
+      "UniChØrd",
+      "Assault Lily 一柳隊",
+      "アイドルマスター シンデレラガールズ"
+    ],
+    "x_handle": "karin_takahashi",
+    "profile_url": "https://ja.wikipedia.org/wiki/高橋花林",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "由良朱合",
+    "name_jp": "由良朱合",
+    "aliases": [
+      "Akari Yura"
+    ],
+    "unit": [
+      "UniChØrd"
+    ],
+    "x_handle": "yura0312akari",
+    "profile_url": "https://actors-hiroshima.com/obog/yuraakari.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "天麻优希",
+    "name_jp": "天麻ゆうき",
+    "aliases": [
+      "Yuuki Temma"
+    ],
+    "unit": [
+      "UniChØrd"
+    ],
+    "x_handle": "TemmaYuuki",
+    "profile_url": "https://swallow-p.com/actor/temma-yuuki/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "May'n",
+    "name_jp": "May'n",
+    "aliases": [
+      "Mayn",
+      "May部長",
+      "中林芽依"
+    ],
+    "unit": [
+      "Abyssmare"
+    ],
+    "x_handle": "mayn_tw",
+    "profile_url": "https://mayn.jp/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "相坂优歌",
+    "name_jp": "相坂優歌",
+    "aliases": [
+      "相坂くん",
+      "Yuuka Aisaka"
+    ],
+    "unit": [
+      "Abyssmare"
+    ],
+    "x_handle": "yuuka_aisaka",
+    "profile_url": "https://www.yuuka-aisaka.com/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "鹫见友美Jiena",
+    "name_jp": "鷲見友美ジェナ",
+    "aliases": [
+      "Jiena",
+      "Tomomi Jiena Sumi"
+    ],
+    "unit": [
+      "Abyssmare"
+    ],
+    "x_handle": "jiena_gaim",
+    "profile_url": "https://kamenridergirls.jp/profile/profile_member.php?id=1000851",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "山田美铃",
+    "name_jp": "山田美鈴",
+    "aliases": [
+      "Misuzu Yamada"
+    ],
+    "unit": [
+      "Abyssmare"
+    ],
+    "x_handle": "misuzu_610",
+    "profile_url": "https://zh.wikipedia.org/wiki/山田美鈴",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "城崎桃华",
+    "name_jp": "城崎桃華",
+    "aliases": [
+      "ももたん",
+      "Momoka Shirosaki"
+    ],
+    "unit": [
+      "EGOEGG"
+    ],
+    "x_handle": "srsk_momoka",
+    "profile_url": "https://d4dj-pj.com/news/20250912/post-1245",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "宇田川桃香",
+    "name_jp": "宇田川ももか",
+    "aliases": [
+      "Momoka Udagawa"
+    ],
+    "unit": [
+      "EGOEGG"
+    ],
+    "x_handle": "momoka_tpg",
+    "profile_url": "https://d4dj-pj.com/news/20250912/post-1245",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "白野优",
+    "name_jp": "白野ユウ",
+    "aliases": [
+      "Yu Shirono"
+    ],
+    "unit": [
+      "EGOEGG"
+    ],
+    "x_handle": "yuu_shirono",
+    "profile_url": "https://d4dj-pj.com/news/20250912/post-1245",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "桃之助",
+    "name_jp": "もものすけ",
+    "aliases": [
+      "Momonosuke"
+    ],
+    "unit": [
+      "EGOEGG"
+    ],
+    "x_handle": "momonosuke1020",
+    "profile_url": "https://d4dj-pj.com/news/20250912/post-1245",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "野本萤",
+    "name_jp": "野本ほたる",
+    "aliases": [
+      "ほーちゃん",
+      "Hotaru Nomoto"
+    ],
+    "unit": [
+      "シークフェルト音楽学院高等部"
+    ],
+    "x_handle": "NomotoHotaru",
+    "profile_url": "https://nomotohotaru.com/news",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "尾崎由香",
+    "name_jp": "尾崎由香",
+    "aliases": [
+      "おざぴゅあ",
+      "Yuka Ozaki"
+    ],
+    "unit": [
+      "シークフェルト音楽学院高等部"
+    ],
+    "x_handle": "ozaki_yuka515",
+    "profile_url": "https://www.ken-on.co.jp/ozaki/profile/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "竹内梦",
+    "name_jp": "竹内夢",
+    "aliases": [
+      "Yume Takeuchi"
+    ],
+    "unit": [
+      "シークフェルト音楽学院高等部"
+    ],
+    "x_handle": "takeuchiyume",
+    "profile_url": "https://takeuchiyume.net/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "松泽可苑",
+    "name_jp": "松澤可苑",
+    "aliases": [
+      "Kanon Matsuzawa"
+    ],
+    "unit": [
+      "シークフェルト音楽学院中等部"
+    ],
+    "x_handle": "matsuzawakanon",
+    "profile_url": "https://eventerlog.com/ja/casts/331995f4-db00-4e2b-be1a-8680fe3d706f",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "久家心",
+    "name_jp": "久家心",
+    "aliases": [
+      "こころ",
+      "Kokoro Kuge"
+    ],
+    "unit": [
+      "シークフェルト音楽学院中等部"
+    ],
+    "x_handle": "kokorokuge_0311",
+    "profile_url": "https://thetv.jp/person/1000080189/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "佐当友莉亚",
+    "name_jp": "佐當友莉亜",
+    "aliases": [
+      "Yuria Sato"
+    ],
+    "unit": [
+      "シークフェルト音楽学院中等部"
+    ],
+    "x_handle": "sato_yuria0310",
+    "profile_url": "https://aunn.co.jp/talent/yuriasato/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "楠木灯",
+    "name_jp": "楠木ともり",
+    "aliases": [
+      "ともりる",
+      "Tomori Kusunoki"
+    ],
+    "unit": [
+      "凛明館女学校",
+      "Project SEKAI・25時、ナイトコードで。",
+      "虹ヶ咲（初代・優木せつ菜）"
+    ],
+    "x_handle": "tomori_kusunoki",
+    "profile_url": "https://www.ll-fans.jp/data/cast/31",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "和气杏未",
+    "name_jp": "和氣あず未",
+    "aliases": [
+      "あじゅじゅ",
+      "Azumi Waki"
+    ],
+    "unit": [
+      "凛明館女学校"
+    ],
+    "x_handle": "azumi_waki",
+    "profile_url": "https://columbia.jp/wakiazumi/prof.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "佐伯伊织",
+    "name_jp": "佐伯伊織",
+    "aliases": [
+      "Iori Saeki",
+      "いおりん"
+    ],
+    "unit": [
+      "凛明館女学校"
+    ],
+    "x_handle": "iori_saeki",
+    "profile_url": "https://thetv.jp/person/2000038546/sns/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "潘惠美",
+    "name_jp": "潘めぐみ",
+    "aliases": [
+      "Megumi Han"
+    ],
+    "unit": [
+      "フロンティア芸術学校"
+    ],
+    "x_handle": "han_meg_han",
+    "profile_url": "https://thetv.jp/person/1000082197/sns/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "富田美忧",
+    "name_jp": "富田美憂",
+    "aliases": [
+      "みゆ",
+      "Miyu Tomita"
+    ],
+    "unit": [
+      "フロンティア芸術学校",
+      "Assault Lily グラン・エプレ",
+      "夜のクラゲは泳げない"
+    ],
+    "x_handle": "miyju_tomita",
+    "profile_url": "https://www.amuse.co.jp/artist/A8701/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "佐佐木未来",
+    "name_jp": "佐々木未来",
+    "aliases": [
+      "みころん",
+      "Mikoi Sasaki"
+    ],
+    "unit": [
+      "Milky Holmes",
+      "Glitter*Green",
+      "フロンティア芸術学校",
+      "声優三姉妹 チームY"
+    ],
+    "x_handle": "mikoiwate_351",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/sasaki_mikoi/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "赤尾光",
+    "name_jp": "赤尾ひかる",
+    "aliases": [
+      "ぴかちゃん",
+      "Hikaru Akao"
+    ],
+    "unit": [
+      "Assault Lily 一柳隊"
+    ],
+    "x_handle": "akao_hikaru",
+    "profile_url": "https://imenterprise.jp/profile.php?id=9",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "夏吉优子",
+    "name_jp": "夏吉ゆうこ",
+    "aliases": [
+      "ゆうゆ",
+      "Yuko Natsuyoshi"
+    ],
+    "unit": [
+      "Assault Lily 一柳隊",
+      "シャインポスト・TINGS"
+    ],
+    "x_handle": "__yuuuumr__",
+    "profile_url": "https://www.kodansha.co.jp/book/products/0000412963",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "井泽美香子",
+    "name_jp": "井澤美香子",
+    "aliases": [
+      "みけ",
+      "Mikako Izawa"
+    ],
+    "unit": [
+      "Assault Lily 一柳隊"
+    ],
+    "x_handle": "izawamikako",
+    "profile_url": "https://zh.wikipedia.org/wiki/井澤美香子",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "星守纱凪",
+    "name_jp": "星守紗凪",
+    "aliases": [
+      "さにゃ",
+      "Sana Hoshimori"
+    ],
+    "unit": [
+      "Assault Lily 一柳隊"
+    ],
+    "x_handle": "sana_hoshimori",
+    "profile_url": "https://www.hoshimori.com/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "藤井彩加",
+    "name_jp": "藤井彩加",
+    "aliases": [
+      "Ayaka Fujii"
+    ],
+    "unit": [
+      "Assault Lily ヘルヴォル"
+    ],
+    "x_handle": "aya_aya816",
+    "profile_url": "https://www.atomicmonkey.jp/talent/fujiiayaka",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "石飞惠里花",
+    "name_jp": "石飛恵里花",
+    "aliases": [
+      "えりりん",
+      "Erika Ishitobi"
+    ],
+    "unit": [
+      "Assault Lily ヘルヴォル"
+    ],
+    "x_handle": "eririn959",
+    "profile_url": "https://holypeak.com/talent/voice-actor-women/erika_ishitobi/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "礒部花凛",
+    "name_jp": "礒部花凜",
+    "aliases": [
+      "かりりん",
+      "Karin Isobe"
+    ],
+    "unit": [
+      "Assault Lily グラン・エプレ",
+      "アイドルマスター シャイニーカラーズ・アンティーカ",
+      "Project SEKAI・Leo/need"
+    ],
+    "x_handle": "Carin_Official",
+    "profile_url": "https://www.amuse.co.jp/artist/A8915/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "德井青空",
+    "name_jp": "徳井青空",
+    "aliases": [
+      "そらまる",
+      "Sora Tokui"
+    ],
+    "unit": [
+      "Milky Holmes",
+      "Glitter*Green",
+      "μ's"
+    ],
+    "x_handle": "tokui_sorangley",
+    "profile_url": "https://milky-holmes.com/unit/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "橘田泉",
+    "name_jp": "橘田いずみ",
+    "aliases": [
+      "いず様",
+      "Izumi Kitta"
+    ],
+    "unit": [
+      "Milky Holmes",
+      "Glitter*Green"
+    ],
+    "x_handle": "izugyoza",
+    "profile_url": "https://hibiki-cast.jp/hibiki_f/kitta_izumi/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "理名",
+    "name_jp": "理名",
+    "aliases": [
+      "Rina",
+      "rina_togetoge"
+    ],
+    "unit": [
+      "トゲナシトゲアリ"
+    ],
+    "x_handle": "rina_togetoge",
+    "profile_url": "https://www.universal-music.co.jp/togenashitogeari/news/2023-07-26/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "夕莉",
+    "name_jp": "夕莉",
+    "aliases": [
+      "Yuri",
+      "yuri_togetoge"
+    ],
+    "unit": [
+      "トゲナシトゲアリ"
+    ],
+    "x_handle": "yuri_togetoge",
+    "profile_url": "https://www.universal-music.co.jp/togenashitogeari/news/2023-07-26/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "美怜",
+    "name_jp": "美怜",
+    "aliases": [
+      "Mirei",
+      "mirei_togetoge"
+    ],
+    "unit": [
+      "トゲナシトゲアリ"
+    ],
+    "x_handle": "mirei_togetoge",
+    "profile_url": "https://www.universal-music.co.jp/togenashitogeari/news/2023-07-26/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "凪都",
+    "name_jp": "凪都",
+    "aliases": [
+      "Natsu",
+      "natsu_togetoge"
+    ],
+    "unit": [
+      "トゲナシトゲアリ"
+    ],
+    "x_handle": "natsu_togetoge",
+    "profile_url": "https://www.universal-music.co.jp/togenashitogeari/news/2023-07-26/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "朱李",
+    "name_jp": "朱李",
+    "aliases": [
+      "Shuri",
+      "shuri_togetoge"
+    ],
+    "unit": [
+      "トゲナシトゲアリ"
+    ],
+    "x_handle": "shuri_togetoge",
+    "profile_url": "https://www.universal-music.co.jp/togenashitogeari/news/2023-07-26/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "青山吉能",
+    "name_jp": "青山吉能",
+    "aliases": [
+      "よっぴー",
+      "よぴぴ",
+      "Yoshino Aoyama"
+    ],
+    "unit": [
+      "結束バンド",
+      "上伊那ぼたん、酔へる姿は百合の花"
+    ],
+    "x_handle": "Yopipi555",
+    "profile_url": "https://yopipinchidx.fanpla.jp/news/2/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "铃代纱弓",
+    "name_jp": "鈴代紗弓",
+    "aliases": [
+      "さゆみん",
+      "Sayumi Suzushiro"
+    ],
+    "unit": [
+      "結束バンド",
+      "上伊那ぼたん、酔へる姿は百合の花",
+      "シャインポスト・TINGS"
+    ],
+    "x_handle": "s_suzushiro",
+    "profile_url": "https://ja.wikipedia.org/wiki/鈴代紗弓",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "水野朔",
+    "name_jp": "水野朔",
+    "aliases": [
+      "Saku Mizuno"
+    ],
+    "unit": [
+      "結束バンド"
+    ],
+    "x_handle": "mizuno_saku",
+    "profile_url": "https://haikyo.co.jp/profile/profile.php?ActorID=13181",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "长谷川育美",
+    "name_jp": "長谷川育美",
+    "aliases": [
+      "Ikumi Hasegawa"
+    ],
+    "unit": [
+      "結束バンド"
+    ],
+    "x_handle": null,
+    "profile_url": "https://www.raccoon-dog.co.jp/talent/r11-hasegawa.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "野口瑠璃子",
+    "name_jp": "野口瑠璃子",
+    "aliases": [
+      "Ruriko Noguchi"
+    ],
+    "unit": [
+      "Project SEKAI・Leo/need"
+    ],
+    "x_handle": "ruriko_noguchi",
+    "profile_url": "https://www.artsvision.co.jp/talent/14337/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "小仓唯",
+    "name_jp": "小倉唯",
+    "aliases": [
+      "ゆいちゃん",
+      "Yui Ogura"
+    ],
+    "unit": [
+      "Project SEKAI・MORE MORE JUMP！"
+    ],
+    "x_handle": "yui_ogura_815",
+    "profile_url": "https://www.ogurayui.jp/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "本泉莉奈",
+    "name_jp": "本泉莉奈",
+    "aliases": [
+      "Rina Honnizumi"
+    ],
+    "unit": [
+      "Project SEKAI・MORE MORE JUMP！"
+    ],
+    "x_handle": "AbbieIzumi",
+    "profile_url": "https://thetv.jp/person/2000008718/sns/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "田边留依",
+    "name_jp": "田辺留依",
+    "aliases": [
+      "るいるい",
+      "Rui Tanabe"
+    ],
+    "unit": [
+      "Project SEKAI・25時、ナイトコードで。"
+    ],
+    "x_handle": "rui_kanimiso",
+    "profile_url": "https://stay-luck.com/talent/tanabe-rui/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "铃木实里",
+    "name_jp": "鈴木みのり",
+    "aliases": [
+      "みのりんご",
+      "Minori Suzuki"
+    ],
+    "unit": [
+      "Project SEKAI・25時、ナイトコードで。"
+    ],
+    "x_handle": "minoringo_staff",
+    "profile_url": "https://www.aoni.co.jp/search/suzuki-minori.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "高桥李依",
+    "name_jp": "高橋李依",
+    "aliases": [
+      "りえりー",
+      "Rie Takahashi"
+    ],
+    "unit": [
+      "夜のクラゲは泳げない",
+      "きみが死ぬまで恋をしたい"
+    ],
+    "x_handle": "taka8rie",
+    "profile_url": "https://ja.wikipedia.org/wiki/高橋李依",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "岛袋美由利",
+    "name_jp": "島袋美由利",
+    "aliases": [
+      "Miyuri Shimabukuro"
+    ],
+    "unit": [
+      "夜のクラゲは泳げない",
+      "ロックは淑女の嗜みでして"
+    ],
+    "x_handle": null,
+    "profile_url": "https://osawa-inc.co.jp/women/shimabukuromiyuri/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "关根明良",
+    "name_jp": "関根明良",
+    "aliases": [
+      "Akira Sekine"
+    ],
+    "unit": [
+      "ロックは淑女の嗜みでして"
+    ],
+    "x_handle": "aki_lucky1216",
+    "profile_url": "https://ja.wikipedia.org/wiki/関根明良",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "福原绫香",
+    "name_jp": "福原綾香",
+    "aliases": [
+      "ふーりん",
+      "Ayaka Fukuhara"
+    ],
+    "unit": [
+      "ロックは淑女の嗜みでして",
+      "アイドルマスター シンデレラガールズ"
+    ],
+    "x_handle": "ayaka_fuurin",
+    "profile_url": "https://fuurin.official.ec/about",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "藤原夏海",
+    "name_jp": "藤原夏海",
+    "aliases": [
+      "Natsumi Fujiwara"
+    ],
+    "unit": [
+      "ロックは淑女の嗜みでして",
+      "淡島百景"
+    ],
+    "x_handle": null,
+    "profile_url": "https://ja.wikipedia.org/wiki/藤原夏海",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "长月葵",
+    "name_jp": "長月あおい",
+    "aliases": [
+      "Aoi Nagatsuki"
+    ],
+    "unit": [
+      "学園アイドルマスター"
+    ],
+    "x_handle": "aoi___nagatsuki",
+    "profile_url": "https://amuleto.jp/talents/nagatsukiaoi.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "小鹿奈绪",
+    "name_jp": "小鹿なお",
+    "aliases": [
+      "小鹿Nao",
+      "Nao Ojika"
+    ],
+    "unit": [
+      "学園アイドルマスター"
+    ],
+    "x_handle": "ojikanao0809",
+    "profile_url": "https://imenterprise.jp/profile.php?id=149",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "饭田光",
+    "name_jp": "飯田ヒカル",
+    "aliases": [
+      "Hikaru Iida"
+    ],
+    "unit": [
+      "学園アイドルマスター"
+    ],
+    "x_handle": "Iida_Hikaru_828",
+    "profile_url": "https://ja.wikipedia.org/wiki/飯田ヒカル",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "川村玲奈",
+    "name_jp": "川村玲奈",
+    "aliases": [
+      "Reina Kawamura"
+    ],
+    "unit": [
+      "学園アイドルマスター"
+    ],
+    "x_handle": "reina_kawamura6",
+    "profile_url": "https://zh.wikipedia.org/wiki/川村玲奈",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "关根瞳",
+    "name_jp": "関根瞳",
+    "aliases": [
+      "ひとみん",
+      "Hitomi Sekine"
+    ],
+    "unit": [
+      "アイドルマスター シャイニーカラーズ・イルミネーションスターズ"
+    ],
+    "x_handle": "s_hitomi_",
+    "profile_url": "https://zh.wikipedia.org/wiki/關根瞳",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "黑木穗乃香",
+    "name_jp": "黒木ほの香",
+    "aliases": [
+      "ほのけ",
+      "Honoka Kuroki"
+    ],
+    "unit": [
+      "アイドルマスター シャイニーカラーズ・アルストロメリア"
+    ],
+    "x_handle": "_kuroki_honoka",
+    "profile_url": "https://zh.wikipedia.org/wiki/黑木穗乃香",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "山根绮",
+    "name_jp": "山根綺",
+    "aliases": [
+      "やや",
+      "Aya Yamane"
+    ],
+    "unit": [
+      "アイドルマスター シャイニーカラーズ・シーズ"
+    ],
+    "x_handle": "ayaMiNTgreen",
+    "profile_url": "https://www.aoni.co.jp/search/yamane-aya.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "朝井彩加",
+    "name_jp": "朝井彩加",
+    "aliases": [
+      "Ayaka Asai"
+    ],
+    "unit": [
+      "響け！ユーフォニアム",
+      "アイドルマスター シャイニーカラーズ・ストレイライト"
+    ],
+    "x_handle": "ayakasai0511",
+    "profile_url": "https://thetv.jp/person/2000000785/sns/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "安济知佳",
+    "name_jp": "安済知佳",
+    "aliases": [
+      "ちかぺ",
+      "Chika Anzai"
+    ],
+    "unit": [
+      "響け！ユーフォニアム",
+      "リコリス・リコイル"
+    ],
+    "x_handle": "Anchika_manager",
+    "profile_url": "https://thetv.jp/person/1000073778/sns/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "寿美菜子",
+    "name_jp": "寿美菜子",
+    "aliases": [
+      "みなちゃん",
+      "Minako Kotobuki"
+    ],
+    "unit": [
+      "響け！ユーフォニアム",
+      "やがて君になる",
+      "けいおん！",
+      "Sphere"
+    ],
+    "x_handle": null,
+    "profile_url": "https://www.kotobukiminako.com/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "若山诗音",
+    "name_jp": "若山詩音",
+    "aliases": [
+      "Shion Wakayama"
+    ],
+    "unit": [
+      "リコリス・リコイル"
+    ],
+    "x_handle": null,
+    "profile_url": "https://ja.wikipedia.org/wiki/若山詩音",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "市之濑加那",
+    "name_jp": "市ノ瀬加那",
+    "aliases": [
+      "いっちー",
+      "Kana Ichinose"
+    ],
+    "unit": [
+      "機動戦士ガンダム 水星の魔女"
+    ],
+    "x_handle": "ichinose_1220",
+    "profile_url": "https://ja.wikipedia.org/wiki/市ノ瀬加那",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "Lynn",
+    "name_jp": "Lynn",
+    "aliases": [
+      "りん",
+      "Lynn 0601"
+    ],
+    "unit": [
+      "機動戦士ガンダム 水星の魔女"
+    ],
+    "x_handle": "Lynn_0601_",
+    "profile_url": "https://ja.wikipedia.org/wiki/Lynn",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "高田忧希",
+    "name_jp": "高田憂希",
+    "aliases": [
+      "ゆっきー",
+      "Yuki Takada"
+    ],
+    "unit": [
+      "やがて君になる"
+    ],
+    "x_handle": null,
+    "profile_url": "https://mausu.net/talent/takada-yuuki.html",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "千本木彩花",
+    "name_jp": "千本木彩花",
+    "aliases": [
+      "ぼんちゃん",
+      "Sayaka Senbongi"
+    ],
+    "unit": [
+      "転生王女と天才令嬢の魔法革命"
+    ],
+    "x_handle": null,
+    "profile_url": "https://ja.wikipedia.org/wiki/千本木彩花",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "石见舞菜香",
+    "name_jp": "石見舞菜香",
+    "aliases": [
+      "まなてぃー",
+      "Manaka Iwami"
+    ],
+    "unit": [
+      "転生王女と天才令嬢の魔法革命"
+    ],
+    "x_handle": "_manaka_430",
+    "profile_url": "https://ja.wikipedia.org/wiki/石見舞菜香",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "和泉风花",
+    "name_jp": "和泉風花",
+    "aliases": [
+      "いずみふ",
+      "Fuka Izumi"
+    ],
+    "unit": [
+      "魔法少女にあこがれて"
+    ],
+    "x_handle": "izm_tako",
+    "profile_url": "https://ja.wikipedia.org/wiki/和泉風花",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "古贺葵",
+    "name_jp": "古賀葵",
+    "aliases": [
+      "あおちゃん",
+      "Aoi Koga"
+    ],
+    "unit": [
+      "魔法少女にあこがれて"
+    ],
+    "x_handle": "824_aoi",
+    "profile_url": "https://ja.wikipedia.org/wiki/古賀葵",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "丰崎爱生",
+    "name_jp": "豊崎愛生",
+    "aliases": [
+      "あきちゃん",
+      "Aki Toyosaki"
+    ],
+    "unit": [
+      "けいおん！",
+      "Sphere"
+    ],
+    "x_handle": null,
+    "profile_url": "https://www.sonymusic.co.jp/artist/akitoyosaki/profile/",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "中村环奈",
+    "name_jp": "中村カンナ",
+    "aliases": [
+      "Kanna Nakamura"
+    ],
+    "unit": [
+      "わたしが恋人になれるわけないじゃん、ムリムリ！"
+    ],
+    "x_handle": "kanna_nakamura",
+    "profile_url": "https://ja.wikipedia.org/wiki/中村カンナ",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "大西沙织",
+    "name_jp": "大西沙織",
+    "aliases": [
+      "さおりん",
+      "Saori Onishi"
+    ],
+    "unit": [
+      "わたしが恋人になれるわけないじゃん、ムリムリ！"
+    ],
+    "x_handle": "o_nishi_sa_ori_",
+    "profile_url": "https://www.animatetimes.com/news/details.php?id=1766628304",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "上田丽奈",
+    "name_jp": "上田麗奈",
+    "aliases": [
+      "うえしゃま",
+      "Reina Ueda"
+    ],
+    "unit": [
+      "私を喰べたい、ひとでなし",
+      "Project SEKAI・Leo/need"
+    ],
+    "x_handle": "ReinaUeda_Staff",
+    "profile_url": "https://pylonport.bandainamcomusiclive.co.jp/more/855",
+    "cn_slang": [],
+    "cn_meme": ""
+  },
+  {
+    "name_zh": "石川由依",
+    "name_jp": "石川由依",
+    "aliases": [
+      "ゆいっしー",
+      "Yui Ishikawa"
+    ],
+    "unit": [
+      "私を喰べたい、ひとでなし"
+    ],
+    "x_handle": "YUI_STAFF",
+    "profile_url": "https://mittma.com/profile/yui_ishikawa/",
+    "cn_slang": [],
+    "cn_meme": ""
+  }
+]
