@@ -27,7 +27,7 @@ class PortableDataTests(unittest.TestCase):
             self.assertTrue((target/'seiyuu_roster.json').is_file())
             (target/'seiyuu_roster.json').write_text('[]',encoding='utf-8')
             paths.initialize(target)
-            self.assertEqual((target/'seiyuu_roster.json').read_text(),'[]')
+            self.assertEqual((target/'seiyuu_roster.json').read_text(encoding='utf-8'),'[]')
 
     def test_data_override_and_config_example_fallback(self):
         with tempfile.TemporaryDirectory() as temp,patch.dict(os.environ,{paths.DATA_ENV:temp,paths.CONFIG_ENV:str(Path(temp)/'missing.toml')}):

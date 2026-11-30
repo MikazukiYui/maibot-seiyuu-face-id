@@ -125,7 +125,7 @@ class AdminTests(unittest.TestCase):
         self.root=Path(self.tmp.name);self.roster=self.root/'roster.json';self.faces=self.root/'faces';self.faces.mkdir()
         self.rows=[{'name_zh':'甲','name_jp':'甲','aliases':['原始'],'unit':['测试'],'x_handle':'@original','profile_url':'https://example.org','cn_slang':[],'cn_meme':''}]
         self.roster.write_text(json.dumps(self.rows),encoding='utf-8')
-        self.patches=[patch.object(admin,'ROSTER',self.roster),patch.object(admin,'FACE_DIR',self.faces),patch.object(admin,'load_roster',lambda:{r['name_zh']:r for r in json.loads(self.roster.read_text())})]
+        self.patches=[patch.object(admin,'ROSTER',self.roster),patch.object(admin,'FACE_DIR',self.faces),patch.object(admin,'load_roster',lambda:{r['name_zh']:r for r in json.loads(self.roster.read_text(encoding='utf-8'))})]
         for p in self.patches:p.start();self.addCleanup(p.stop)
         self.reader=SimpleNamespace(current=lambda:None)
 
@@ -138,7 +138,7 @@ class AdminTests(unittest.TestCase):
         import hashlib
         digest=hashlib.sha256(self.roster.read_bytes()).hexdigest()
         admin.dispatch({'action':'edit_person','name':'甲','cn_slang':['外号'],'cn_meme':'梗注','roster_sha256':digest},None,self.reader,None)
-        result=json.loads(self.roster.read_text());self.assertEqual(result[0]['aliases'],['原始']);self.assertEqual(result[0]['cn_slang'],['外号'])
+        result=json.loads(self.roster.read_text(encoding='utf-8'));self.assertEqual(result[0]['aliases'],['原始']);self.assertEqual(result[0]['cn_slang'],['外号'])
         self.assertEqual(len(list(self.root.glob('*.bak'))),1)
 
     def test_stale_edit_rejected(self):
